@@ -2,11 +2,11 @@
 
 **Marketing executive. AI product builder. Business problem solver.**
 
-I like solving problems, especially the ones people have learned to work around.
+I build teams, grow businesses and put AI to work. As a fractional CMO and entrepreneur, my work spans healthcare, marketing, SaaS and business operations.
 
-My career has been spent helping companies grow, building marketing teams and making business decisions backed by data. Today, I'm also building AI-powered products and tools that help people work smarter, make better decisions and spend less time on repetitive tasks.
+Beyond developing products like [Kaxori](https://kaxori.com) and the [NuParadym NXST LEAP ROI Calculator](https://nuparadym.com/nxst-leap-roi-calculator/), I run a private AI workspace that brings specialized agents, cloud and local language models, a RAG knowledge system and my everyday business tools together. I use AI for everything from research and analytics to creative production, software development and workflow automation.
 
-I come at technology from the business side. What problem are we solving? Who benefits? How do we know it works? Those are the questions I ask before we write the first line of code.
+My test is simple: Does it solve a real problem, improve the work and deliver measurable value?
 
 ## What I'm building
 
