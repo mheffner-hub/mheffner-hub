@@ -86,6 +86,24 @@ Hyper Drift is an original browser-based space adventure that combines arcade fl
 
 Not every project needs a business case. Sometimes curiosity is a good enough reason to build something.
 
+## Cloud and local LLMs | The right model for the job
+
+I work with both cloud-based and locally hosted large language models (LLMs). I don't believe one model is the right answer for everything.
+
+My cloud-based toolkit includes OpenAI's ChatGPT and Codex, Anthropic's Claude and Google's Gemini. I use these platforms for everything from research and complex reasoning to product development, content creation and software development.
+
+I also run local LLMs on my own hardware using Ollama and Open WebUI, including models from the Qwen, Granite and Nemotron families.
+
+Why run models locally?
+
+- Reduce reliance on paid cloud inference for recurring or high-volume tasks.
+- Keep appropriate internal workloads and data within my own environment.
+- Experiment with different models without relying on a single provider.
+- Evaluate model performance, resource requirements, response quality and speed.
+- Support my AI agents, RAG knowledge system and automated workflows.
+
+I'm continually evaluating which workloads belong in the cloud and which can be handled locally. The goal is to improve efficiency, manage operating costs and maintain the quality of the work, rather than simply use the largest or newest model available.
+
 ## How I work with AI
 
 I use AI as a development partner, not a substitute for judgment. I define the problem, establish requirements, work through design decisions, test the results and decide what is ready to ship.
@@ -100,8 +118,9 @@ I use AI as a development partner, not a substitute for judgment. I define the p
 
 | Area | Tools and technologies |
 | --- | --- |
-| AI and development | ChatGPT, Claude, Codex, Gemini |
-| Agents and knowledge systems | Ollama, Open WebUI, RAG, MCP |
+| Cloud AI and development | OpenAI (ChatGPT, Codex), Anthropic (Claude), Google (Gemini) |
+| Local LLMs | Ollama, Open WebUI, Qwen, Granite, Nemotron |
+| Agents and knowledge systems | Multi-agent orchestration, RAG, MCP |
 | Application development | JavaScript, TypeScript, Python, Next.js |
 | Cloud and data | Supabase, PostgreSQL, Render, Netlify |
 | Marketing intelligence | GA4, CRM, attribution, SEO and AEO |
