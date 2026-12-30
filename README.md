@@ -18,11 +18,17 @@ The platform brings together AI-assisted document development, ATS analysis, Sig
 
 I'm also developing Kaxori's marketing intelligence capabilities, including customer acquisition, analytics, search visibility and AI-driven discovery.
 
-### Next Leap (NXST LEAP) | Healthcare ROI and operational intelligence
+### [NuParadym NXST LEAP ROI Calculator](https://nuparadym.com/nxst-leap-roi-calculator/) | Healthcare ROI and operational intelligence
 
 What happens to a dental practice or healthcare organization when you improve an operational workflow? What is the financial impact, and what assumptions are driving it?
 
-Next Leap is a decision-support platform that helps healthcare leaders explore those questions, model different scenarios and evaluate opportunities for improvement. A controlled MVP has been deployed for validation.
+The NuParadym NXST LEAP ROI Calculator helps dental and healthcare leaders explore the potential financial and operational impact of AI adoption, model different scenarios and evaluate opportunities for improvement.
+
+**[Try the live NXST LEAP ROI Calculator](https://nuparadym.com/nxst-leap-roi-calculator/)**
+
+## Projects in development
+
+The following projects started as tools for my own use, research or experimentation. Several are in beta testing, and I'm considering making them publicly available once I've tested them and feel they're ready. For now, their source code remains private.
 
 ### AI agents and workflows | Making AI useful at work
 
