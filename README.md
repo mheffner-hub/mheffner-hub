@@ -30,11 +30,39 @@ The NuParadym NXST LEAP ROI Calculator helps dental and healthcare leaders explo
 
 The following projects started as tools for my own use, research or experimentation. Several are in beta testing, and I'm considering making them publicly available once I've tested them and feel they're ready. For now, their source code remains private.
 
-### AI agents and workflows | Making AI useful at work
+### My private AI workspace | More than one assistant
 
-I'm developing and experimenting with AI agents that can research, organize information, retrieve knowledge, analyze data and automate recurring business tasks.
+I work with a growing network of private AI agents in my own environment. Rather than asking one AI to do everything, I'm building a system where different agents focus on different parts of the work and an orchestrator helps coordinate them.
 
-My work includes retrieval-augmented generation (RAG), local language models, multi-agent workflows and executive reporting. I'm especially interested in how teams can put AI to work while protecting sensitive information and keeping people accountable for decisions.
+Think of it as a small digital team. Each agent has a job, and I have scoreboards and dashboards to help me keep track of projects, priorities, progress and what still needs attention.
+
+Some of the jobs these agents support include:
+
+- Research, source verification and business intelligence.
+- Marketing performance, growth scoreboards and executive reporting.
+- Content development, editorial reviews and knowledge management.
+- Project tracking, workflow coordination and recurring tasks.
+- File organization, storage analysis and disk space management.
+
+The system continues to evolve as I identify new challenges, improve workflows and add specialized agents. I remain responsible for the decisions, priorities and quality of the work.
+
+### My RAG system | Making years of knowledge useful again
+
+I have a private retrieval-augmented generation (RAG) system operating in my own environment to help me work with my accumulated research, business documents, strategies, project records and knowledge bases.
+
+Instead of starting from scratch every time I ask an AI a question, I can draw on relevant information from my own knowledge base. That helps with research, content development, strategic planning, product development and business decisions.
+
+I'm continuing to expand how the system organizes, indexes and retrieves information across my projects. The goal is to build a useful institutional memory that can support my work over time, with sensitive personal information excluded from retrieval and sources checked when accuracy matters.
+
+### AI-assisted storage and data management | Getting my digital house in order
+
+Years of business projects, research, photographs and backups can create quite a digital mess. Why not put AI to work on that problem, too?
+
+I'm using AI-assisted tools and developing workflows to monitor storage across multiple drives and cloud locations, identify duplicate files, understand what's consuming disk space and improve how information is organized.
+
+The work includes mapping file inventories, reviewing backup coverage, recommending consolidation and identifying opportunities to reclaim storage. I'm working toward more continuous monitoring, with human review before important files are moved or removed.
+
+It's another example of how AI can solve an everyday problem, not just write an email or generate a report.
 
 ### Dental CMO Co-Pilot | Applied AI for healthcare marketing
 
