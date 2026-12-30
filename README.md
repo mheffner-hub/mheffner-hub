@@ -104,6 +104,29 @@ Why run models locally?
 
 I'm continually evaluating which workloads belong in the cloud and which can be handled locally. The goal is to improve efficiency, manage operating costs and maintain the quality of the work, rather than simply use the largest or newest model available.
 
+## My AI-powered business and marketing hub
+
+AI is much more useful when it works with the tools I already use. I'm connecting my AI workspace to the applications that support my businesses, from marketing and creative production to analytics, research and project management.
+
+Depending on the task, I use connectors, APIs, agent-assisted workflows or AI alongside the application's native tools. I don't need every application to have its own AI assistant. I need the tools to work together.
+
+| Business function | Tools I work with | How AI supports the work |
+| --- | --- | --- |
+| Creative and design | Adobe Photoshop, Lightroom, Canva | Image editing, creative development, graphics and brand consistency |
+| Video production | Adobe Premiere Pro | Video editing, production planning and content development |
+| Marketing and CRM | GoHighLevel, HubSpot | Campaign development, customer journeys, lead management and marketing operations |
+| Marketing intelligence | Google Analytics 4, SpyFu | Acquisition analysis, search research, SEO, AEO and performance reporting |
+| Content and publishing | WordPress, LinkedIn, GoHighLevel | Research, editorial development, content distribution and publishing preparation |
+| Business operations | Airtable, Google Drive, Microsoft OneDrive | Project records, scoreboards, document organization and knowledge management |
+| Communications | Gmail, Outlook, Zoom | Research intake, meeting preparation, follow-up and communication workflows |
+| Product development | GitHub, Supabase, Render | Product requirements, development coordination, testing and deployment workflows |
+
+Here's what that looks like in practice. I can take a business question, use AI to research it, retrieve relevant information from my own knowledge base, develop a recommendation, prepare the supporting graphics or video, and turn that work into an executive report or marketing campaign.
+
+The same environment can support other parts of my business, such as reviewing product performance, tracking growth against a scoreboard or organizing the files and research behind a project.
+
+Some of these connections are already part of my daily workflows; others are being expanded. I keep human review in place for important decisions, sensitive information and what gets published.
+
 ## How I work with AI
 
 I use AI as a development partner, not a substitute for judgment. I define the problem, establish requirements, work through design decisions, test the results and decide what is ready to ship.
