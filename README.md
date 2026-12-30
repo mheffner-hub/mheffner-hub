@@ -46,6 +46,30 @@ Some of the jobs these agents support include:
 
 The system continues to evolve as I identify new challenges, improve workflows and add specialized agents. I remain responsible for the decisions, priorities and quality of the work.
 
+**AI orchestration architecture (public overview)**
+
+```mermaid
+flowchart TD
+    A["Business objectives & requests"] --> B["Orchestrator / command center"]
+    B --> C["Research & intelligence"]
+    B --> D["Content & creative"]
+    B --> E["Engineering & operations"]
+    C --> F["Shared RAG knowledge"]
+    D --> F
+    E --> F
+    C --> G["Cloud & local LLMs"]
+    D --> G
+    E --> G
+    G --> H["Approved tools & integrations"]
+    F --> I["Evidence & quality review"]
+    H --> I
+    I --> J["Human approval & scoreboards"]
+    J --> K["Reports, products & actions"]
+    J -. "Feedback" .-> B
+```
+
+This is the operating model I'm developing around my existing agent and knowledge-system foundations. Individual integrations and automated handoffs are at different stages of validation. Human approval is retained for important actions and releases.
+
 ### My RAG system | Making years of knowledge useful again
 
 I have a private retrieval-augmented generation (RAG) system operating in my own environment to help me work with my accumulated research, business documents, strategies, project records and knowledge bases.
@@ -53,6 +77,24 @@ I have a private retrieval-augmented generation (RAG) system operating in my own
 Instead of starting from scratch every time I ask an AI a question, I can draw on relevant information from my own knowledge base. That helps with research, content development, strategic planning, product development and business decisions.
 
 I'm continuing to expand how the system organizes, indexes and retrieves information across my projects. The goal is to build a useful institutional memory that can support my work over time, with sensitive personal information excluded from retrieval and sources checked when accuracy matters.
+
+**PhylaxRAG | Knowledge retrieval architecture (public overview)**
+
+```mermaid
+flowchart TD
+    A["Approved research & business documents"] --> B["Ingestion, metadata & duplicate checks"]
+    B --> C["Indexed knowledge base"]
+    B --> D["Embeddings / vector index"]
+    E["Question or agent request"] --> F["Hybrid keyword & semantic retrieval"]
+    C --> F
+    D --> F
+    F --> G["Relevant evidence & source references"]
+    G --> H["Local or approved cloud LLM"]
+    H --> I["Grounded answer, brief or analysis"]
+    I --> J["Human review & application"]
+```
+
+My local-first PhylaxRAG foundation uses document ingestion, ChromaDB vector storage and hybrid retrieval to help connect my AI workflows to relevant source material. The diagram simplifies the architecture for public viewing; internal data, access details and proprietary implementation are not included.
 
 ### AI-assisted storage and data management | Getting my digital house in order
 
