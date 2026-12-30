@@ -110,13 +110,13 @@ AI is much more useful when it works with the tools I already use. I'm connectin
 
 Depending on the task, I use connectors, APIs, agent-assisted workflows or AI alongside the application's native tools. I don't need every application to have its own AI assistant. I need the tools to work together.
 
-| Business function | Tools I work with | How AI supports the work |
+| Business function | Some tools I work with | How AI supports the work |
 | --- | --- | --- |
 | Creative and design | Adobe Photoshop, Lightroom, Canva | Image editing, creative development, graphics and brand consistency |
 | Video production | Adobe Premiere Pro | Video editing, production planning and content development |
 | Marketing and CRM | GoHighLevel, HubSpot | Campaign development, customer journeys, lead management and marketing operations |
-| Marketing intelligence | Google Analytics 4, SpyFu | Acquisition analysis, search research, SEO, AEO and performance reporting |
-| Content and publishing | WordPress, LinkedIn, GoHighLevel | Research, editorial development, content distribution and publishing preparation |
+| Marketing intelligence | Google Analytics 4, Semrush, SpyFu, Apify | Acquisition analysis, SEO, AEO, web research, data collection and performance reporting |
+| Content and publishing | WordPress, LinkedIn, YouTube, GoHighLevel | Research, editorial development, video content, distribution and publishing preparation |
 | Business operations | Airtable, Google Drive, Microsoft OneDrive | Project records, scoreboards, document organization and knowledge management |
 | Communications | Gmail, Outlook, Zoom | Research intake, meeting preparation, follow-up and communication workflows |
 | Product development | GitHub, Supabase, Render | Product requirements, development coordination, testing and deployment workflows |
@@ -137,7 +137,7 @@ I use AI as a development partner, not a substitute for judgment. I define the p
 - **Measure what matters.** A working prototype is a milestone, not proof of business value.
 - **Keep learning.** Experiment, test, improve and share what works.
 
-## Tools I work with
+## Some tools I work with
 
 | Area | Tools and technologies |
 | --- | --- |
@@ -146,7 +146,8 @@ I use AI as a development partner, not a substitute for judgment. I define the p
 | Agents and knowledge systems | Multi-agent orchestration, RAG, MCP |
 | Application development | JavaScript, TypeScript, Python, Next.js |
 | Cloud and data | Supabase, PostgreSQL, Render, Netlify |
-| Marketing intelligence | GA4, CRM, attribution, SEO and AEO |
+| Marketing intelligence | GA4, Semrush, SpyFu, Apify, CRM, attribution, SEO and AEO |
+| Content and publishing | WordPress, LinkedIn, YouTube, GoHighLevel |
 | Development and testing | GitHub, AI-assisted coding, version control and quality assurance |
 
 Most of my repositories are private because they contain proprietary products, business logic or work in development. This profile shares what I'm working on without making those assets public.
