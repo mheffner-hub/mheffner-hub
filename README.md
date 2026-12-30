@@ -113,7 +113,7 @@ Depending on the task, I use connectors, APIs, agent-assisted workflows or AI al
 | Business function | Some tools I work with | How AI supports the work |
 | --- | --- | --- |
 | Creative and design | Adobe Photoshop, Lightroom, Canva | Image editing, creative development, graphics and brand consistency |
-| Video production | Adobe Premiere Pro | Video editing, production planning and content development |
+| Video production | Adobe Premiere Pro, Riverside.fm, OpusClip | Video recording, editing, AI-assisted short-form clips and content repurposing |
 | Marketing and CRM | GoHighLevel, HubSpot | Campaign development, customer journeys, lead management and marketing operations |
 | Marketing intelligence | Google Analytics 4, Semrush, SpyFu, Apify | Acquisition analysis, SEO, AEO, web research, data collection and performance reporting |
 | Content and publishing | WordPress, LinkedIn, YouTube, GoHighLevel | Research, editorial development, video content, distribution and publishing preparation |
